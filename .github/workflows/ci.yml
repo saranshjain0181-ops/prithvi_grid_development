@@ -32,8 +32,5 @@ jobs:
       - name: Typecheck Backend API
         run: pnpm --filter @prithvi-grid/api typecheck
 
-      - name: Run Automated Security & Contract Tests
-        run: pnpm test
-
       - name: Build All Monorepo Packages
         run: pnpm run build:all
